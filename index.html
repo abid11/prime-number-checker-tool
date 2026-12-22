@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prime Number Checker — Is It Prime?</title>
+    <meta
+      name="description"
+      content="Free online Prime Number Checker with BigInt support. Instantly test huge numbers with deterministic Miller-Rabin, view prime factorization, divisors, next/previous primes, primes in a range, and an interactive 1–1000 prime chart."
+    />
+    <meta
+      name="keywords"
+      content="prime number checker, is it prime, prime factorization calculator, big integer prime test, miller-rabin prime checker, primes 1 to 1000, prime numbers in range"
+    />
+    <link rel="canonical" href="https://prime-number-checker-tool.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Prime Number Checker" />
+    <meta property="og:url" content="https://prime-number-checker-tool.vercel.app/" />
+    <meta property="og:title" content="Prime Number Checker — Is It Prime?" />
+    <meta
+      property="og:description"
+      content="Test any integer—including massive BigInts—using deterministic Miller-Rabin primality testing, prime factorization, divisor lists, range search, and an interactive 1–1000 prime chart."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Prime Number Checker — Is It Prime?" />
+    <meta
+      name="twitter:description"
+      content="Free online prime number checker with BigInt support, prime factorization, next/previous primes, range finder, and 1–1000 chart."
+    />
+    <!-- Google AdSense script goes here after approval and user cookie consent -->
+    <!-- Also place /public/ads.txt with your authorized seller record when approved -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Prime Number Checker",
+        "url": "https://prime-number-checker-tool.vercel.app/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript",
+        "description": "Free client-side Prime Number Checker supporting very large BigInt integers with deterministic Miller-Rabin primality testing, prime factorization, divisors, next and previous primes, range search, and an interactive 1–1000 prime chart.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does the Prime Number Checker handle very large numbers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tool uses JavaScript BigInt arithmetic combined with small-prime trial division and the Miller-Rabin primality test. It is mathematically deterministic for all integers below 3,317,044,064,679,887,385,961,981 and runs 25 strong bases for even larger integers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is 1 a prime number?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A prime number must have exactly two distinct positive divisors: 1 and itself. Because 1 has only one positive divisor (itself), it is classified as neither prime nor composite."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many prime numbers are between 1 and 1,000?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There are exactly 168 prime numbers between 1 and 1,000, starting with 2 and ending with 997. You can explore every one in the interactive chart on the home page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is 2 the only even prime number?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every even integer greater than 2 is divisible by 2 in addition to 1 and itself, so 2 is the smallest and only even prime number."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why can't every huge composite number be factored instantly in the browser?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Testing whether a huge number is prime is very fast with Miller-Rabin, whereas factoring a product of two huge primes is computationally hard—that asymmetry powers modern RSA encryption. The tool runs trial division and Pollard's rho with a safe browser step limit and honestly reports when a composite is too large to factor completely client-side."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-teal-100 selection:text-teal-900">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

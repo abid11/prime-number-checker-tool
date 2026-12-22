@@ -1,0 +1,6 @@
+{
+  "name": "Prime Number Checker",
+  "description": "Free online Prime Number Checker with BigInt support, deterministic Miller-Rabin testing, prime factorization, divisors, next/previous primes, range finder, and interactive 1–1000 prime chart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
